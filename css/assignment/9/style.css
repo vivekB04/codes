@@ -1,0 +1,106 @@
+.body {
+    background-color:rgba(245, 239, 231, 0.918);
+     font-family: "Poppins";
+}
+.main_container{
+        /* background-color:rgba(245, 239, 231, 0.918); */
+    margin-left: 50px;
+    margin-top: 30px ;
+    position: relative;
+}
+.title_container {
+    display: flex;
+    flex-direction: row;
+}
+
+.slogan h1 {
+    color: rgba(31, 41, 55, 1);
+    margin-bottom: 10px;
+        /* line-height: 167.85px; */
+}
+
+.slogan p {
+    margin-top: 12px;
+    color: rgba(107, 114, 128, 1);
+}
+
+.menu_btn {
+    width: 150px;
+    border: rgba(234, 88, 12, 1) solid 2px;
+    color: rgba(234, 88, 12, 1);
+    height: 30px;
+    border-radius: 9.57px;
+    padding-top: 15px;
+    padding-bottom: 5px;
+    padding-left: 30px;
+    padding-right: 9px;
+    font-weight: 600;
+    font-size: large;
+    position: absolute;
+    right: 110px;
+    top: 20px
+}
+
+.menu_cont{
+/* width: 300px;
+height: 400px; */
+display: flex;
+flex-direction: row;
+gap: 20px;
+
+}
+.food_card{
+width: 250px;
+height: 330px;
+/* background-color: burlywood; */
+  background-color:rgba(245, 239, 231, 0.918);
+padding-left: 30px;
+padding-top:30px;
+border-radius: 20px;
+}
+.food_card img{
+    width: 220px;
+    height: 190px;
+}
+
+.food_info{
+    display: flex;
+    flex-direction: column;
+    
+    
+}
+.food_info h3{
+    margin-top: 0px;
+    margin-bottom: 0px;
+
+}
+
+.food_info p{
+     margin-top: 0px;
+    margin-bottom: 5px;
+    color: rgba(107, 114, 128, 1);
+}
+
+
+.price{
+
+    display: flex;
+    flex-direction:row;
+    position: relative;
+    /* align-content: center; */
+}
+
+.price h3{
+    color: rgba(31, 41, 55, 1);
+}
+
+.add_btn{
+    background-color: rgba(234, 88, 12, 1);
+    color: rgba(255, 255, 255, 1);
+    height: 27px;
+    width: 60px;
+    position: absolute;
+    right: 10px;
+    padding: 12px 12px 12px 12px;
+    border-radius: 10px;
+}

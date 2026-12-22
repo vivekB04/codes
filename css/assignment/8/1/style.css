@@ -1,0 +1,95 @@
+body{
+    background-color: black;
+    font-family: monospace;
+
+}
+div{
+    height: 500px;
+    width: 400px;
+    background-color: rgb(240, 248, 255);
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.banner{
+background-color: antiquewhite;
+height :100px;
+width: 380px;
+}
+
+.profileImg{
+    border: 5px solid rgb(240, 248, 255) ;
+    border-radius: 50%;
+    height: 70px;
+    width: 70px;
+    position:absolute;
+    top:80px;
+    left: 45px;
+
+
+}
+img{
+    border-radius: 50%;
+    height: 80px;
+    width: 80px;
+  
+        overflow: hidden;
+}
+#infopos{
+    /* background-color: chocolate; */
+    display: inline-block;
+    height: 70px;
+    width: 350px;
+    position: relative;
+    top:40px
+
+
+}
+.follow{
+    background-color: blue;
+    border-radius: 20px;
+    height: 10px;
+    width: 60px;
+    padding-top: 6px;
+    padding-bottom: 5px;
+    padding-right: 6px;
+    position: absolute;
+    right: 20px;
+    top:30px;
+
+
+}
+.follow>p{
+    margin:2px;
+    position: relative;
+    bottom: 6px;
+    left: 4px;
+    color: white;
+
+}
+
+.namePos{
+    height: 50px;
+    width: 160px;
+    position:relative;
+
+}
+.namePos>h2{
+    margin: 5px;
+}
+.namePos p{
+    margin: 5px;
+    font-size: 10px;
+
+}
+.description{
+    font-size: small;
+    /* background-color: chartreuse; */
+    position: relative;
+     height: 70px;
+    width: 350px;
+    top: 20px;
+}
+.description>p{
+    padding-left: 14px;
+}

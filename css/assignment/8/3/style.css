@@ -1,0 +1,17 @@
+.container{
+    border: 1px;
+}
+.sale{
+    padding-left: 10px;
+    border-radius: 20px;
+    background-color: chocolate;
+    color: aliceblue;
+    height: 20px;
+    width: 70px;
+
+}
+
+.stoolImg img{
+    height: 150px;
+    width: 150px;
+}

@@ -1,0 +1,122 @@
+.body {}
+
+.container {
+    padding-top: 10px;
+    padding-left: 44.46px;
+    padding-right: 44.46px;
+    padding-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+
+
+}
+
+.title_info {
+    display: flex;
+    flex-direction: column;
+    height: 115.2px;
+
+}
+
+.title_info h1 {
+    margin-bottom: 10px;
+    color: rgba(15, 23, 42, 1);
+    letter-spacing: -0.96px;
+    font-size: 47.85px;
+    line-height: 27.42px;
+    margin-top: 25px;
+}
+
+.title_info p {
+    margin-top: 0px;
+    color: rgba(100, 116, 139, 1);
+    font-size: 21.27px;
+    line-height: 27px;
+}
+
+.products {
+display: grid;
+grid-template-columns: repeat(4,1fr);
+gap: 12.58px;
+}
+.product_card {
+    display: flex;
+    flex-direction: column;
+    width: 270.4px;
+    height: 380.5px;
+    position: relative;
+    border: 1.33px solid rgba(226, 232, 240, 1);
+    padding: 15.9px;
+    border-radius: 18.61px;
+    box-shadow: 0px 2.66px 13.29px 0px rgba(15, 23, 42, 0.04);
+
+}
+.product_card img{
+    border-radius: 13.29px;
+    width: 270px;
+}
+.like{
+    background-color: rgba(255, 255, 255, 1);
+    border-radius: 22.6px;
+    padding: 11px;
+    position: absolute;
+    width: 20.2px;
+    height: 20.2px;
+    right:20px;
+    top: 20px;
+}
+.product_info{
+    
+}
+.product_info h3{
+    color: rgba(15, 23, 42, 1);
+    font-size: 21.93px;
+    line-height: 18px;
+    margin-bottom: 15px;
+}
+.product_info p{
+    gap:6.65px;
+    color: rgba(15, 23, 42, 1);
+    size: 21px;
+    font-weight: 600;
+    /* line-height: 1px; */
+    margin-bottom: 4px;
+    margin-top: 0px;
+}
+.no_of_solds{
+    color: rgba(100, 116, 139, 1);
+    font-weight: 400;
+}
+
+
+.price {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.price h3{
+    margin-top: 10px;
+    
+}
+
+.price del {
+    margin-top: 12.720px;
+    color: rgba(100, 116, 139, 1);
+    /* font-size: ; */
+}
+
+.add_to_cart_btn{
+    background-color: rgba(0, 82, 255, 1);
+    height: 46px;
+    width: 270px;
+    border-radius: 10.63px;
+    border: 1px;
+    font-size: 18.61px;
+    color: rgba(255, 255, 255, 1);
+    font-weight: 600;
+    letter-spacing: 0px;
+text-align: center;
+/* vertical-align: top; */
+}
+

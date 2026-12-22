@@ -1,0 +1,40 @@
+body{
+    font-family: monospace;
+    /* display: block; */
+    /* display: inline; */
+
+}
+nav{
+    border-width: 1px;
+}
+
+h2{
+    display: inline;
+    margin-right: 280px;
+    padding: 30px;
+
+
+}
+h6{
+    display: inline;
+    padding: 5px;
+}
+
+#button1{
+    background-color: azure;
+    border-width: 1px;
+    border-radius: 5px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    margin-left: 16%;
+
+}
+
+#button2{
+    background-color: blue;
+    color: azure;
+    border-radius: 5px;
+    border-width: 0px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+}
